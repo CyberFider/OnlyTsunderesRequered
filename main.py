@@ -155,10 +155,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-```
-
-requirements.txt
-
-```
-matplotlib>=3.7
-```
