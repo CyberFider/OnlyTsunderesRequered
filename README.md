@@ -1,2 +1,37 @@
 # OnlyTsunderesRequered
 a group school project about parsing a site, analyzing and making some graphics on VScode
+```markdown
+# Загрузка недели
+
+Python-приложение для анализа учебной нагрузки школьника.
+
+## Что делает
+- Ввод предметов: название, день недели, часы
+- Подсчёт нагрузки по дням
+- Флаг «перегруз» (больше 6 ч в день)
+- Поиск «окон» (день с 1–2 ч)
+- Столбчатая диаграмма (matplotlib)
+- Сохранение отчёта в report.txt
+
+## Установка
+```bash
+pip install -r requirements.txt
+```
+
+Запуск
+
+```bash
+python main.py
+```
+
+Пример работы
+
+1. Ввести: «Алгебра», день 1, часы 7
+2. Программа отметит понедельник как «перегруз»
+3. Сохранит chart.png и report.txt
+
+Технологии
+
+Python 3.10+, matplotlib, json
+
+```
